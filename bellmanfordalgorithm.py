@@ -1,3 +1,4 @@
+
 # Bellman-Ford Algorithm for Distance Vector Routing
 
 def bellman_ford(vertices, edges, source):
@@ -50,17 +51,19 @@ nodes = ["A", "B", "C", "D", "E", "F", "G"]
 
 # Each edge is represented as (source, destination, link cost).
 # Both directions are included because the links are bidirectional.
+
 edges = [
-    (0, 1, 4), (1, 0, 4),
-    (0, 2, 5), (2, 0, 5),
-    (1, 2, 1), (2, 1, 1),
-    (1, 3, 7), (3, 1, 7),
-    (2, 3, 3), (3, 2, 3),
-    (2, 4, 6), (4, 2, 6),
-    (3, 4, 2), (4, 3, 2),
-    (3, 5, 4), (5, 3, 4),
-    (4, 5, 1), (5, 4, 1),
-    (5, 6, 2), (6, 5, 2)
+    (0, 1, 7), (1, 0, 7),
+    (0, 2, 9), (2, 0, 9),
+    (0, 3, 5), (3, 0, 5),
+    (1, 2, 4), (2, 1, 4),
+    (1, 3, 8), (3, 1, 8),
+    (2, 3, 6), (3, 2, 6),
+    (2, 4, 3), (4, 2, 3),
+    (3, 4, 7), (4, 3, 7),
+    (3, 5, 2), (5, 3, 2),
+    (4, 5, 5), (5, 4, 5),
+    (5, 6, 8), (6, 5, 8)
 ]
 
 print("DISTANCE VECTOR ROUTING - BELLMAN-FORD ALGORITHM")
